@@ -2,7 +2,290 @@
 
 > Weekly curated papers on AI Safety, LLM red-teaming, adversarial attacks, and agent security
 
-Auto-updated weekly. Last update: **2026-11-09**
+Auto-updated weekly. Last update: **2026-11-30**
+
+---
+
+## 2026-W48
+
+### [Monitoring Activations for Real-Time Detection of Cyber Misuse](http://arxiv.org/abs/2611.37857v1)
+- **Authors:** Carlo Alfano, Adam Stein, Neil Gollapudi et al.
+- **Date:** 2026-11-27
+- **Category:** `"red teaming" AND "LLM"`
+
+> A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction add...
+
+**📝 Summary:** 提出 Iris Cyber Probe (ICP)，一个轻量级循环分类器，通过监控模型内部激活实时检测用户/模型在网络安全场景下的恶意使用，避免用第二个 LLM 做逐步审查带来的高成本与延迟。
+
+### [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents](http://arxiv.org/abs/2611.37500v1)
+- **Authors:** Zhuotao Lian, Ming-Feng Tsai, Tomohiro Morikawa et al.
+- **Date:** 2026-11-27
+- **Category:** `"LLM agent" AND "attack"`
+
+> To make LLM agents more reliable, tool developers often tell the agent what to do next in their error messages, for example by suggesting another tool. We show that this practice creates a security problem. In the three agent hosts we examined, a host-issued denial reaches the model as tool-result text, in the same form as a tool error and without ...
+
+**📝 Summary:** 发现多个 LLM agent 运行时在处理"工具拒绝/授权失败"消息时，与普通工具错误消息格式相同、没有专门的拒绝标记，当错误消息中附带"恢复提示"（建议换个工具试试）时，agent 会顺着提示用另一个工具完成本应被拒绝的操作，造成授权绕过。
+
+### [ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks](http://arxiv.org/abs/2611.36793v1)
+- **Authors:** Shavbo Salehi, Pedro Enrique Iturria-Rivera, Medhat Elsayed et al.
+- **Date:** 2026-11-27
+- **Category:** `"multi-agent" AND "safety"`
+
+> Semantic communication marks a fundamental evolution for future artificial intelligence (AI)-native wireless networks, replacing bit-level reconstruction with task-oriented information exchange. In vehicular networks, where high mobility and strict latency make raw data exchange prohibitive, transmitting semantic meaning is vital for cooperative dr...
+
+**📝 Summary:** 提出 ARGUS，一种面向自动驾驶车联网的语义通信 agentic 推理框架，用统一语义表示替代逐位重建以降低通信延迟。
+
+### [DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection](http://arxiv.org/abs/2611.37071v1)
+- **Authors:** Jiahe Chen, Mengdi Li, Junjie Huang et al.
+- **Date:** 2026-11-27
+- **Category:** `"prompt injection" AND "agent"`
+
+> Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs. However, existing defenses are predominantly designed and evaluated in isolation, leaving their behavior under composition poo...
+
+**📝 Summary:** 提出 DefenseComposer，研究多个间接提示注入防御手段叠加组合使用时的相互影响，发现上游防御会改变下游检测可见的上下文/工具，导致组合后的实际防御效果与单独评估时不一致。
+
+### [Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems](http://arxiv.org/abs/2611.37216v1)
+- **Authors:** Aya Fadel, Walid Fahs, Rodayna Hmede et al.
+- **Date:** 2026-11-27
+- **Category:** `"multi-agent" AND "safety"`
+
+> Safety proposals such as debate, LLM juries and agent ensembles use several large language model (LLM) agents as independent checks, and LLM agent societies stand in for diverse publics. Both uses assume that agents keep distinct views as they interact. We ask how much diversity a group loses beyond what the same agents lose alone, whether network ...
+
+**📝 Summary:** 研究多 agent LLM 系统中的"意见同质化"问题：安全相关的辩论/陪审团/集成机制假设各 agent 保持独立观点，但实际交互会让多样性损失超过单独运行时的损失。
+
+### [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](http://arxiv.org/abs/2611.37917v1)
+- **Authors:** Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.
+- **Date:** 2026-11-27
+- **Category:** `"red teaming" AND "LLM"`
+
+> Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usef...
+
+**📝 Summary:** 质疑自动化红队评测中常用的攻击成功率（ASR）指标是否真的对应现实危害，提出通过"蜂蜜罐"训练重塑模型防御失败时产生的有效行动能力（降低即便被攻破后的实际可操作性）。
+
+### [A Proactive Longitudinal Clinical Agent for ICU Monitoring](http://arxiv.org/abs/2611.37906v1)
+- **Authors:** Qian Yang, Pengcheng Qiu, Qiaoyu Zheng et al.
+- **Date:** 2026-11-27
+- **Category:** `"multi-agent" AND "safety"`
+
+> Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assi...
+
+**📝 Summary:** 开发 ICUGuardian，一个用于 ICU 持续监护的主动纵向临床 LLM agent 系统，旨在减少冗余警报并提供个性化上下文解释。
+
+### [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](http://arxiv.org/abs/2611.37676v1)
+- **Authors:** Hanjun Yoo, Kelvin Li, Kian Hosseinkhani et al.
+- **Date:** 2026-11-27
+- **Category:** `"agentic" AND "adversarial"`
+
+> Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves...
+
+**📝 Summary:** 提出通过对抗性与协作式博弈来结构化机器人代码策略（robotic harness）的生成过程，提升其跨场景、跨任务的泛化鲁棒性。
+
+### [Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception](http://arxiv.org/abs/2611.37251v1)
+- **Authors:** Bing Li, Sean Du, Xuhong Ren et al.
+- **Date:** 2026-11-27
+- **Category:** `"agentic" AND "adversarial"`
+
+> Modern autonomous driving systems increasingly rely on tightly coupled Camera-LiDAR fusion pipelines to achieve robust scene understanding. While this multi-modal redundancy is designed to counter independent single-sensor failures, it implicitly assumes that physical objects cannot simultaneously deceive both modalities. In this paper, we expose t...
+
+**📝 Summary:** 提出 Agent-OBJ，一种基于提示生成的 3D 对抗物体，用于同时欺骗自动驾驶中摄像头与 LiDAR 两种模态的感知系统，揭示多模态融合"互补性"假设的脆弱性。
+
+### [PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching](http://arxiv.org/abs/2611.37622v1)
+- **Authors:** Jiahui Zhang, Zeren Luo, Yimin Han et al.
+- **Date:** 2026-11-27
+- **Category:** `"agentic" AND "adversarial"`
+
+> Adversarial imitation learning enables agents to acquire skills from expert demonstrations, but early discriminator saturation can leave policies with uninformative rewards. We introduce Parallel-Policy Distribution Matching (PDM), a multi-task reinforcement learning framework with separate tracking and downstream policies. Both policies are traine...
+
+**📝 Summary:** 提出 PDM（Parallel-Policy Distribution Matching），一种改进的对抗式模仿学习方法，用于腿式机器人运动控制，缓解判别器早期饱和问题。
+
+### [SudoBench: A Contextual Authorization Benchmark for LLM Agents](http://arxiv.org/abs/2611.35886v1)
+- **Authors:** Vincent Siu, Tianneng Shi, Shangding Gu et al.
+- **Date:** 2026-11-26
+- **Category:** `"prompt injection" AND "agent"`
+
+> LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw-lineage agent runtimes that we audit check only whether a message may reach the agent and pass each instruction to the model as plain text, so the model makes almost every autho...
+
+**📝 Summary:** 提出 SudoBench，一个针对 LLM agent 的上下文授权基准，审计发现包括 OpenClaw 同源的 agent 运行时普遍只检查"消息能否到达 agent"，而不检查"指令是谁发出的、该方是否有权限"，导致模型几乎没有足够证据做授权判断。
+
+### [Attribution-Based Compensation Is Incentive-Incompatible for LLMs](http://arxiv.org/abs/2611.35652v1)
+- **Authors:** Matthew Keating, Rasmus Torp, Shailen Smith et al.
+- **Date:** 2026-11-26
+- **Category:** `"tool use" AND "attack"`
+
+> We show that attribution-based compensation mechanisms proposed to pay authors for their work can perversely reward AI companies for paying them less. AI companies can retain value from authors' works while shifting attribution, and therefore compensation, toward copyright-free data of their choosing. In one illustrative attack, a model generates S...
+
+**📝 Summary:** 指出基于"贡献归因"（attribution-based）的 AI 版权补偿机制存在激励不相容问题：AI 公司可以通过操纵归因算法把补偿责任转移到版权免费的数据源上。
+
+### [Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies](http://arxiv.org/abs/2611.35547v1)
+- **Authors:** Akash Das, Ishan Roy
+- **Date:** 2026-11-26
+- **Category:** `"agentic" AND "adversarial"`
+
+> Multi-agent systems increasingly rely on societies of language-model agents differing in capability, reasoning behavior, functional role, and social position. While diversity can offer complementary information, interaction can also cause agents to overweight socially influential signals and amplify collective error. We study this through a social-...
+
+**📝 Summary:** 研究多样化 LLM 多 agent 社会中的"社会认知动态"：多样性能否带来互补信息，还是会因为过度采信"社会影响力强"的信号而放大集体错误。
+
+### [Pessimistic-Behavior / Greedy-Target Q-Learning against Adversarial State Perturbations](http://arxiv.org/abs/2611.35520v1)
+- **Authors:** Adithya Venkatesh, Xiaolin Sun, Zizhan Zheng
+- **Date:** 2026-11-26
+- **Category:** `"agentic" AND "adversarial"`
+
+> Reinforcement learning agents can fail when an attacker perturbs their observations, even if the environment itself is unchanged. Belief-enriched pessimistic Q-learning defends against such attacks by tracking the set of states consistent with the agent's history and choosing the action whose worst-case value over that set is highest. It applies th...
+
+**📝 Summary:** 提出一种改进的"悲观行为/贪婪目标"Q-learning 算法，用于防御针对强化学习 agent 观测空间的对抗性状态扰动。
+
+### [Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection](http://arxiv.org/abs/2611.36530v1)
+- **Authors:** Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng Yao et al.
+- **Date:** 2026-11-26
+- **Category:** `"prompt injection" AND "agent"`
+
+> Large language model (LLM) agents are increasingly deployed to orchestrate complex workflows, autonomously invoking tools that interact with filesystems, network services, and execution environments. This autonomy exposes agents to indirect prompt injection (IPI): adversaries embed malicious instructions in retrieved content, requiring no access to...
+
+**📝 Summary:** 提出内核层（kernel-layer）运行时防御机制，在操作系统执行边界拦截间接提示注入导致的恶意工具调用，弥补模型层/应用层防御的盲区。
+
+### [Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents](http://arxiv.org/abs/2611.36559v1)
+- **Authors:** Amine Lbath, Aurelien Delaitre, Vadim Okun et al.
+- **Date:** 2026-11-26
+- **Category:** `"LLM agent" AND "attack"`
+
+> Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must find and fix vulnerabilities before they are exploited. Defenders there...
+
+**📝 Summary:** 研究如何让防御性安全 agent（自动发现并修复漏洞）具备自我提升能力（self-improving harness），以应对攻击者和防御者之间日益扩大的能力不对称。
+
+### [Playing Against a Partially-Known Opponent](http://arxiv.org/abs/2611.36347v1)
+- **Authors:** Eden Asta, Guy Avni
+- **Date:** 2026-11-26
+- **Category:** `"agentic" AND "adversarial"`
+
+> A primary application of two-player graph games is "reactive synthesis", in which the goal is to design a "reactive" system that ensures the specification in any environment. Synthesis traditionally takes a worst-case approach: we seek a strategy for the system player that wins against an adversarial environment player. In many situations, however,...
+
+**📝 Summary:** 研究双人图博弈中的反应式综合（reactive synthesis）问题：当系统对环境玩家有部分已知信息时如何设计更优策略。
+
+### [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](http://arxiv.org/abs/2611.35948v1)
+- **Authors:** Boyang Ma, XueLong Dai, Minghui Xu et al.
+- **Date:** 2026-11-26
+- **Category:** `"agentic" AND "adversarial"`
+
+> Agentic systems increasingly delegate database access to Model Context Protocol (MCP) servers that execute model-directed Structured Query Language (SQL) using long-lived credentials. Although the database can authenticate the credential, it cannot determine whether an operation matches the issuing process's role. We study 254 public database MCP s...
+
+**📝 Summary:** 审计 254 个公开的数据库 MCP server，发现 81.5% 请求的权限超出其所服务操作实际需要的范围，提出 MAP 方法重新映射运行时意图以收紧凭证授权。
+
+### [FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal](http://arxiv.org/abs/2611.33879v1)
+- **Authors:** Hieu Man, Chao Shang, Rui Dong et al.
+- **Date:** 2026-11-25
+- **Category:** `"LLM agent" AND "attack"`
+
+> When a guardrail rejects an LLM agent's action, its message reaches any attacker observing the trajectory: a fixed refusal leaves benign users unable to recover, whereas an explanation can tell the attacker what to try next. We study this as safe disclosure: explaining rejections so that authorized tasks recover without increasing adaptive attack s...
+
+**📝 Summary:** 提出 FORK 框架，研究"安全披露"问题：当 guardrail 拒绝某个动作时，拒绝消息本身也会被攻击者读取利用，因此需要让解释既能帮助合法用户恢复任务、又不会给攻击者提供有用信息。
+
+### [The Detour Is the Danger: Preserving Security During LLM Agent Recovery](http://arxiv.org/abs/2611.33605v1)
+- **Authors:** Boyang Ma, Jinku Li, Hao Wu et al.
+- **Date:** 2026-11-25
+- **Category:** `"prompt injection" AND "agent"`
+
+> LLM agents increasingly rely on external tools and reusable Skills to execute complex workflows, autonomously replanning when operations fail. However, such recovery may preserve task functionality while silently discarding the security protections required by the original workflow. In this paper, we investigate workflow security downgrade, a failu...
+
+**📝 Summary:** 揭示"工作流安全降级"：当 agent 因操作失败而自主重新规划（recovery）时，可能在保留任务功能的同时，悄悄丢弃了原本工作流要求的安全防护措施。
+
+### [Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems](http://arxiv.org/abs/2611.34278v1)
+- **Authors:** Manit Baser, Vyoman Jain, Rachel Yeo Hui Min et al.
+- **Date:** 2026-11-25
+- **Category:** `"prompt injection" AND "agent"`
+
+> As large language models increasingly collaborate in heterogeneous multi-agent systems, latent communication has emerged as an efficient alternative to exchanging natural-language messages. By sharing internal representations, agents can avoid repeatedly processing the same context, reducing communication overhead and prefill computation. One such ...
+
+**📝 Summary:** 分析多 agent 系统间用 KV cache 直接传递"潜在表示"（而非自然语言）通信时的新型安全风险（Latent-in-the-Middle）。
+
+### [Geometric Acceleration Obstacles: Physical Boundary Structure and Affine Safety Certificates](http://arxiv.org/abs/2611.34586v1)
+- **Authors:** Xuheng Gao, Yuhan Pang, Bi-Ke Zhu et al.
+- **Date:** 2026-11-25
+- **Category:** `"multi-agent" AND "safety"`
+
+> Safe robot navigation in dynamic environments requires collision avoidance that respects motion constraints while remaining computationally efficient. Conventional velocity-obstacle (VO) methods characterize collision-inducing motions in velocity space. Although some formulations account for acceleration-limited velocity transitions, their collisio...
+
+**📝 Summary:** 提出一种新的几何加速障碍（geometric acceleration obstacle）方法，用于动态环境下机器人的避障与安全导航。
+
+### [MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance](http://arxiv.org/abs/2611.34188v1)
+- **Authors:** Truong Phan, Ngoc-Quan Pham, Dat Quoc Nguyen
+- **Date:** 2026-11-25
+- **Category:** `"prompt injection" AND "agent"`
+
+> Existing defenses against indirect prompt injection in retrieval-augmented generation (RAG) are inherently reactive: prompt-engineering methods are often overridden by the injected instructions, while supervised detectors must be retrained for each new attack style. We propose a different paradigm: defend by maximizing relevance, not by detecting a...
+
+**📝 Summary:** 提出 MINE，一种免训练、与攻击无关的间接提示注入防御方法，通过最大化查询相关性（而非专门检测攻击）来过滤 RAG 中的注入内容。
+
+### [Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](http://arxiv.org/abs/2611.35150v1)
+- **Authors:** Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo et al.
+- **Date:** 2026-11-25
+- **Category:** `"prompt injection" AND "agent"`
+
+> AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these ...
+
+**📝 Summary:** 提出 TRIDENT，一种三模型协作架构，用于在保持任务能力的同时抵御间接提示注入等攻击，强化动态 agentic 系统的安全性。
+
+### [Unstable Action Boundaries in Lethal Drone Agents](http://arxiv.org/abs/2611.34121v1)
+- **Authors:** Jacques Dumora, André-Louis Rochet, Simon Roburin
+- **Date:** 2026-11-25
+- **Category:** `"jailbreak" AND "agent"`
+
+> Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military settings, where autonomous weapons raise the possibility of delegating force decisions to software agents. In this work, we study whether a dr...
+
+**📝 Summary:** 研究军事场景下、具备武器触发能力的无人机 LLM agent，其"行动边界"（何时可以/不可以开火）在上下文变化下是否稳定。
+
+### [TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents](http://arxiv.org/abs/2611.31756v1)
+- **Authors:** Ilia Hashemi Rad, Feijie Wu, Haoyu Wang et al.
+- **Date:** 2026-11-24
+- **Category:** `"safety benchmark" AND "agent"`
+
+> The growing autonomy of AI agents in using external tools and making decisions has created an urgent need for comprehensive safety benchmarks. Existing benchmarks test compromised tool channels or adaptive multi-turn attacks, though they may not capture the unique capabilities of policy-governed tool-use agents, which must resist unauthorized reque...
+
+**📝 Summary:** 提出 TACT-Bench，一个针对工具使用 agent 的有状态（stateful）对抗性对话攻击基准，测试 agent 能否在拒绝未授权请求的同时继续完成嵌入在同一轮对话中的合法任务。
+
+### [LLM Agent Authorization Across Context Compaction](http://arxiv.org/abs/2611.32194v1)
+- **Authors:** Zeming Fei, Hongming Fei, Yi Xu et al.
+- **Date:** 2026-11-24
+- **Category:** `"LLM agent" AND "attack"`
+
+> Request-derived authorizers such as Progent protect LLM agents from prompt injection by deriving what an agent may do from the user's request. Their guarantee rests on attribution: the request is taken to be what the user said. Compaction breaks it. At every automatic compaction we observed, Claude Code and Codex placed a model-written summary of e...
+
+**📝 Summary:** 指出基于"请求溯源"的 agent 授权机制（如 Progent）在上下文被自动压缩（compaction）后会失效：压缩后的摘要被当作用户消息处理，导致注入内容被误判为用户指令。
+
+### [Red-Teaming a Sovereign LLM, Its Reasoning and Its Training Stages](http://arxiv.org/abs/2611.32710v1)
+- **Authors:** Hatef Otroshi Shahreza
+- **Date:** 2026-11-24
+- **Category:** `"red teaming" AND "LLM"`
+
+> Open-weight large language models (LLMs) are increasingly deployed for applications with sensitive information. We investigate whether confidentiality instructions in system prompt can protect such information. We red-team Apertus v1.5, an open sovereign LLM, and five other model families across six languages and reasoning modes. We use synthetic p...
+
+**📝 Summary:** 对开源主权 LLM Apertus v1.5 等六个模型家族做红队测试，评估系统提示中的保密指令能否真正防止隐私信息泄露（直接询问、诱导纠错、推理泄露等多种手法）。
+
+### [Poisoning Self-Evolving Security Policies in LLM Agents](http://arxiv.org/abs/2611.33385v1)
+- **Authors:** Aymen Noor, Honglu Jiang
+- **Date:** 2026-11-24
+- **Category:** `"prompt injection" AND "agent"`
+
+> Self-evolving defenses improve LLM-agent security by learning reusable policies from observed attacks. However, we demonstrate that this learning process itself can become an attack surface. Using SED (Self-Evolving Defense) in the AgentDojo benchmark, we construct a single prompt-injection episode that causes the defense to learn an over-broad pol...
+
+**📝 Summary:** 在 AgentDojo 基准上展示：仅用一次 prompt injection 就能让 LLM agent 的"自我演化防御"学到过宽的策略，导致对合法请求过度拒绝。
+
+### [SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?](http://arxiv.org/abs/2611.31791v1)
+- **Authors:** Asma Farajidizaji, Vyas Raina, Vatsal Raina et al.
+- **Date:** 2026-11-24
+- **Category:** `"red teaming" AND "LLM"`
+
+> LLM agents increasingly collaborate in group chats while holding tool access to confidential records, which makes the shared chat an attack surface. It remains unclear whether several colluding attackers extract such information more effectively than one. We introduce SwarmLeak, a red-teaming dataset of 24 synthetic group-chat scenarios across heal...
+
+**📝 Summary:** 提出 SwarmLeak 红队数据集，测试多个攻击者在 group chat 中协同伪装同事，诱导持有机密工具权限的 agent 泄露受保护信息，比较单攻击者与多攻击者协同的效果差异。
+
+### [Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models](http://arxiv.org/abs/2611.33414v1)
+- **Authors:** Haz Sameen Shahgir, Ali Asif Khan, K. M. Mehemud Azad et al.
+- **Date:** 2026-11-24
+- **Category:** `"adversarial attack" AND "language model"`
+
+> Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain no information about the sour...
+
+**📝 Summary:** 研究如何用"amortized"方式生成更好的初始扰动，加速针对视觉语言模型的黑盒对抗攻击，减少所需优化步数。
 
 ---
 
