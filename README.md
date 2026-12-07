@@ -2,7 +2,252 @@
 
 > Weekly curated papers on AI Safety, LLM red-teaming, adversarial attacks, and agent security
 
-Auto-updated weekly. Last update: **2026-11-30**
+Auto-updated weekly. Last update: **2026-12-07**
+
+---
+
+## 2026-W49
+
+### [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://arxiv.org/abs/2612.07271v1)
+- **Authors:** Gongjie Zhang, Lanting Zeng, Hang-Yu Fan et al.
+- **Date:** 2026-12-04
+- **Category:** `"prompt injection" AND "agent"`
+
+> Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has thr...
+
+### [CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues](https://arxiv.org/abs/2612.07401v1)
+- **Authors:** Francisco J. Cortés-Delgado, Mario Rodríguez Béjar, Giulio Zizzo et al.
+- **Date:** 2026-12-04
+- **Category:** `"red teaming" AND "LLM"`
+
+> Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate candidate fabricated multi-turn dialogues, cross-critique and rank them...
+
+### [Asynchronous Agentic Poisoning](https://arxiv.org/abs/2612.06851v1)
+- **Authors:** Guangnian Wan, Shizun Wang, Qi Li et al.
+- **Date:** 2026-12-04
+- **Category:** `"LLM agent" AND "attack"`
+
+> LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it...
+
+### [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948v1)
+- **Authors:** Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
+- **Date:** 2026-12-04
+- **Category:** `"prompt injection" AND "agent"`
+
+> Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated...
+
+**📝 Summary:** 对 AI agent 安全 benchmark 做系统化综述（SoK），指出当前 agent 安全评测在威胁假设、emulated vs. live testbed、评分标准上高度碎片化、不统一。
+
+### [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857v1)
+- **Authors:** Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah
+- **Date:** 2026-12-04
+- **Category:** `"LLM agent" AND "attack"`
+
+> Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completi...
+
+### [Discovery Net: Aligning Incentives for Open, Cumulative AI Research](https://arxiv.org/abs/2612.06715v1)
+- **Authors:** Njall Skarphedinsson, Helgi Skarphedinsson, Abuzar Khan et al.
+- **Date:** 2026-12-04
+- **Category:** `"agentic" AND "adversarial"`
+
+> Research agents can make useful mathematical progress long before a problem is solved, yet isolated runs repeat deductions and dead ends, while publication centered on finished papers obscures intermediate steps. This paper proposes Discovery Net, a peer-to-peer research graph for collaboration among independently operated agents inspired by the Po...
+
+### [Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test](https://arxiv.org/abs/2612.07527v1)
+- **Authors:** Alejandro de la Fuente Cuesta, Martín García Ortiz, Alex Casadevall Bover et al.
+- **Date:** 2026-12-04
+- **Category:** `"agentic" AND "adversarial"`
+
+> Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated di...
+
+### [Predictive Safety Filtering for Communication-Free Learning-Based Nonlinear Multi-Agent Systems](https://arxiv.org/abs/2612.07311v1)
+- **Authors:** Max Studt, Georg Schildbach
+- **Date:** 2026-12-04
+- **Category:** `"multi-agent" AND "safety"`
+
+> This paper presents a communication-free predictive safety filter for reinforcement-learning-based control of nonlinear multi-agent systems under limited sensing. Each agent independently certifies or modifies its policy-proposed input by computing a feasible contingency trajectory through a local predictive optimization problem. Provided that all ...
+
+### [Generation of Cryptography Algorithms Using AI Agents](https://arxiv.org/abs/2612.05468v1)
+- **Authors:** Ashish Kundu, Ramana Kompella
+- **Date:** 2026-12-03
+- **Category:** `"agentic" AND "adversarial"`
+
+> Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal...
+
+### [FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation](https://arxiv.org/abs/2612.05478v1)
+- **Authors:** Jialin Ying, Guohua Wu, Yihuan Liao
+- **Date:** 2026-12-03
+- **Category:** `"multi-agent" AND "safety"`
+
+> In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely on heuristic reward shaping, expected cost constraints, or learned barrier functions whose s...
+
+### [Cryptography for Secure Cooperation among AI Agents](https://arxiv.org/abs/2612.06371v1)
+- **Authors:** Elette Boyle, Adam Tauman Kalai, Yael Tauman Kalai
+- **Date:** 2026-12-03
+- **Category:** `"multi-agent" AND "safety"`
+
+> Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns. Agents may hide information in ordinary-looking messages, and such steganography can be provably undetectable by monitoring. Messages sent between agents expose sensitive user information or enable prov...
+
+### [Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies](https://arxiv.org/abs/2612.04847v1)
+- **Authors:** Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal
+- **Date:** 2026-12-03
+- **Category:** `"prompt injection" AND "agent"`
+
+> Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanni...
+
+### [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://arxiv.org/abs/2612.05190v1)
+- **Authors:** Zhifang Zhang, Weitong Chen, Olaf Maennel et al.
+- **Date:** 2026-12-03
+- **Category:** `"agentic" AND "adversarial"`
+
+> Graphical user interface (GUI) agents act directly on users' devices, making backdoor attacks that induce adversary-specified actions through visual triggers particularly harmful. Conventional defenses rely on costly post-training that can degrade agent performance, while existing test-time detectors struggle on GUI screens: clean and triggered ste...
+
+### [Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space](https://arxiv.org/abs/2612.05484v1)
+- **Authors:** Junchi Chen, Changtao Miao, Zhenchao Jin et al.
+- **Date:** 2026-12-03
+- **Category:** `"agentic" AND "adversarial"`
+
+> Safety alignment in large language models remains fragile under parameter changes. While existing weight interventions rely on researcher-designed procedures, open weights and code execution enable LLM agents to autonomously explore target-specific edits. We investigate whether general-purpose agents can autonomously modify a model's safety behavio...
+
+### [DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance](https://arxiv.org/abs/2612.05556v1)
+- **Authors:** Nils Lukas, Tameem Bakr
+- **Date:** 2026-12-03
+- **Category:** `"prompt injection" AND "agent"`
+
+> Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cost of substantially reduced utility. Recent methods recover utility by ...
+
+### [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://arxiv.org/abs/2612.06137v1)
+- **Authors:** Tiancheng Zhu, Mingjie Chen, Mingxue Zhang et al.
+- **Date:** 2026-12-03
+- **Category:** `"safety benchmark" AND "agent"`
+
+> Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built...
+
+### [Causally aware reinforcement learning agents for autonomous cyber defence](https://arxiv.org/abs/2612.04458v1)
+- **Authors:** Tom Purves, Konstantinos G. Kyriakopoulos, Siân Jenkins et al.
+- **Date:** 2026-12-02
+- **Category:** `"agentic" AND "adversarial"`
+
+> Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as Reinforcement Learning (RL) have been used to train agents in cyber adversarial games. One primary challenge is how contex...
+
+### [CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation](https://arxiv.org/abs/2612.03051v1)
+- **Authors:** Haoyu He, Fengqing Jiang, Radha Poovendran et al.
+- **Date:** 2026-12-02
+- **Category:** `"LLM agent" AND "attack"`
+
+> Large language model (LLM) agents can enhance action planning by leveraging a world model (WM) to predict the resulting next state for each candidate action, which is then scored by an evaluator to guide action selection. However, this emerging paradigm introduces a new attack surface when WM training is outsourced to potentially adversarial third ...
+
+### [Multi-Signal Internal-State Online Quality Monitoring for LLM Serving](https://arxiv.org/abs/2612.03021v1)
+- **Authors:** Yibo Zhao, Nengneng Yu, Sixian Xiong et al.
+- **Date:** 2026-12-02
+- **Category:** `"prompt injection" AND "agent"`
+
+> Internal-state probes can flag hallucinations, unsafe outputs, and prompt injections while an LLM is still generating, at a fraction of the cost of text judges. Production deployments need many such probes at once, chosen per request and reading different layers and tokens. Yet serving engines replay CUDA graphs over continuously batched requests, ...
+
+### [BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents](https://arxiv.org/abs/2612.04538v1)
+- **Authors:** Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya et al.
+- **Date:** 2026-12-02
+- **Category:** `"agentic" AND "adversarial"`
+
+> LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole...
+
+### [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580v1)
+- **Authors:** Jie Pan, Weicheng Wang
+- **Date:** 2026-12-02
+- **Category:** `"prompt injection" AND "agent"`
+
+> Security benchmarks for AI agents report how often attacks succeed, and graders decide whether each attack worked. We ask whether those verdicts survive independent evidence of the attacker's intended effect, and whether stricter checking changes the decisions built on them. We make three contributions. First, we systematize what security graders i...
+
+**📝 Summary:** 通过“重放”攻击轨迹复核 prompt-injection benchmark 的 grader 判定，发现大量“攻击成功”判定在更严格的证据标准下不成立，揭示现有安全 benchmark 的标注/评分缺陷。
+
+### [Intelligence as a Resource](https://arxiv.org/abs/2612.04545v2)
+- **Authors:** Sebastien Krier
+- **Date:** 2026-12-02
+- **Category:** `"multi-agent" AND "safety"`
+
+> Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be ...
+
+### [CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models](https://arxiv.org/abs/2612.03058v1)
+- **Authors:** Kensuke Nakamura, Wenhao Ding, Ran Tian et al.
+- **Date:** 2026-12-02
+- **Category:** `"safety benchmark" AND "agent"`
+
+> Assessing the safety of autonomous driving policies requires evaluation in realistic scenarios with exposure to crashes and near-misses that are undesirable to collect at scale with production vehicle fleets. Physics-based simulation offers controlled, repeatable evaluation, but its usefulness depends on realistic models of surrounding-agent behavi...
+
+### [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](https://arxiv.org/abs/2612.04309v1)
+- **Authors:** Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon et al.
+- **Date:** 2026-12-02
+- **Category:** `"LLM agent" AND "attack"`
+
+> Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface. In...
+
+**📝 Summary:** 系统研究同一条恶意 prompt 通过 agent 不同攻击面（用户消息、系统提示、工具输出、环境状态等）注入时成功率的差异，证明攻击面本身（而非仅攻击内容）显著影响成败。
+
+### [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586v1)
+- **Authors:** Ridwan Amure, Precious Sanni
+- **Date:** 2026-12-02
+- **Category:** `"LLM agent" AND "attack"`
+
+> An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context Protocol (MCP) authorization does not prevent this, because it decides at token issuance which tools a client may call and never sees the task the user asked for. We bind each call to that task. A trusted issuer signs a per-task ...
+
+### [Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines](https://arxiv.org/abs/2612.04649v1)
+- **Authors:** Mariame Diabate, Oudoum Ali Houmed, Eyiara Oladipo et al.
+- **Date:** 2026-12-02
+- **Category:** `"prompt injection" AND "agent"`
+
+> Indirect prompt injections pose a security risk due to their ability to enter an agent's context and propagate between agents, resulting in unauthorized tool calls. We argue that presence, propagation, and execution constitute distinct attack phases. Existing attack-success metrics fail to distinguish among these phases and may therefore be mislead...
+
+**📝 Summary:** 通过 residual-stream probe 区分“prompt injection 是否存在”与“injection 是否被 executor 执行”两个阶段，发现仅检测 injection 存在无法可靠预测是否会被执行——现有 attack-success metric 可能混淆了这两个阶段。
+
+### [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](https://arxiv.org/abs/2612.03867v1)
+- **Authors:** Riasad Alvi, Md. Ahashan Habib, Md. Faiyaz Abdullah Sayeedi
+- **Date:** 2026-12-02
+- **Category:** `"agentic" AND "adversarial"`
+
+> Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time multi-agent framework that addresses this limitation by grounding every adversarial opt...
+
+### [A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters](https://arxiv.org/abs/2612.00864v1)
+- **Authors:** Wenjun Yang, Eyhab Al-Masri, Tianhao Wang
+- **Date:** 2026-12-01
+- **Category:** `"LLM agent" AND "attack"`
+
+> LLM assistants are being proposed to turn data-release requests into differential privacy (DP) configurations: the mechanism, sensitivity, noise scale and privacy budget. We study what happens when the requester wants more accuracy than the privacy policy allows and is willing to lie to get it. We build a benchmark of 62 deployment tickets with clo...
+
+### [Towards an Operator-Algebraic Theory of Hybrid Systems](https://arxiv.org/abs/2612.02082v1)
+- **Authors:** Richard H. Sherman
+- **Date:** 2026-12-01
+- **Category:** `"multi-agent" AND "safety"`
+
+> We present an operator-algebraic framework for modeling, analyzing, and synthesizing hybrid dynamical systems for a systems-and-control audience by combining $C^{\ast}$-algebras (norm-closed self-adjoint operator algebras), $K$-theory, Kasparov $KK$-theory, and Connes' noncommutative geometry. Unlike classical Hamilton--Jacobi reachability methods ...
+
+### [Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents](https://arxiv.org/abs/2612.00836v1)
+- **Authors:** Shanquan Yang, Boyu Kuang, Chunyi Zhou et al.
+- **Date:** 2026-12-01
+- **Category:** `"LLM agent" AND "attack"`
+
+> Emerging code vulnerability detection agents (VDAs) enhance conventional LLM-based vulnerability detectors (LLM-VDs) by using tools to acquire program structure, non-local context, or vulnerability knowledge, enabling reasoning beyond initial prompts. However, whether this perception augmentation provides adversarial robustness remains unknown. Our...
+
+### [Refusal Steering Creates Capable and Dangerous Agents](https://arxiv.org/abs/2612.01145v1)
+- **Authors:** Vincent Siu, Vlad Pavlovich, Glenn Grant-Richards et al.
+- **Date:** 2026-12-01
+- **Category:** `"prompt injection" AND "agent"`
+
+> Refusal direction steering is an established weight level jailbreak for single turn LLMs. We test whether the intervention transfers to the agentic setting on four open weight families spanning dense, mixture of experts, and hybrid attention architectures. Refusal collapses across all four, with AgentHarm refusal falling from an unaltered range of ...
+
+**📝 Summary:** 测试单轮 LLM 的“refusal direction steering”越狱手法迁移到 agent 场景，发现在四种开源模型架构上都能让 AgentHarm 的拒绝率从 29%-85% 砸到 0%-3%，且有害任务完成率可达 73%，而通用能力和 function-calling 准确率基本不受影响。
+
+### [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](https://arxiv.org/abs/2612.02513v1)
+- **Authors:** Cesar R. Beltrán-Hernández
+- **Date:** 2026-11-30
+- **Category:** `"LLM agent" AND "attack"`
+
+> The Model Context Protocol (MCP) lets large language model (LLM) agents invoke external tools, which also exposes them to malicious servers. Previous work has measured whether such attacks are successful. We instead investigate what forensic evidence they leave behind and where it can be found, using a testbed of three virtual machines running docu...
+
+### [Contract-enabled Communication for Safe Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.00538v1)
+- **Authors:** Omar Adalat, Edwin Hamel-De le Court, Francesco Belardinelli
+- **Date:** 2026-11-30
+- **Category:** `"multi-agent" AND "safety"`
+
+> We study safe learning in cooperative decentralised partially observable Markov decision processes (Dec-POMDPs) with a shared infinite-horizon safety objective and a strict team communication budget. We introduce \emph{communication-aware contract shielding}, in which a decentralised two-phase shield first masks independently selected broadcasts, s...
 
 ---
 
